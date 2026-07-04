@@ -1,0 +1,9 @@
+public class Main {
+    public static void main(String[] args){
+        int precio = 100;
+        int descuento = 20;
+        int total = precio - descuento;
+
+        System.out.println(total);
+    }
+}
